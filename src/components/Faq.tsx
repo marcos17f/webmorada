@@ -8,13 +8,13 @@ const PERGUNTAS = [
 export default function Faq() {
   return (
     <section id="faq" className="faq">
-      <div className="sec-head" data-reveal>
-        <span className="bracket">[ Perguntas frequentes ]</span>
-        <h2>Ficou alguma <em>dúvida?</em></h2>
+      <div className="sec-head">
+        <span className="label">Perguntas frequentes</span>
+        <h2>Ficou alguma dúvida?</h2>
       </div>
       <div className="faq-list">
         {PERGUNTAS.map((p, i) => (
-          <details key={p.q} data-reveal open={i === 0}>
+          <details key={p.q} open={i === 0}>
             <summary>{p.q}<i aria-hidden="true">+</i></summary>
             <p>{p.a}</p>
           </details>
