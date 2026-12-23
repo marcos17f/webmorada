@@ -6,8 +6,8 @@ const display = Instrument_Serif({ subsets: ["latin"], variable: "--font-display
 const body = Inter({ subsets: ["latin"], variable: "--font-body" })
 
 export const metadata: Metadata = {
-  title: "Brilhante Conceito | Joalheria e Salão",
-  description: "Joalheria e salão de beleza em uma experiência exclusiva, no Piauí Shopping, em Picos - PI.",
+  title: "Web Morada Decor | Móveis artesanais em alumínio",
+  description: "Móveis artesanais sob medida em alumínio para áreas internas e externas. Fábrica e loja em Sarandi - PR, atendimento para todo o Brasil.",
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

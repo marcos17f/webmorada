@@ -1,15 +1,14 @@
 "use client"
 
 import { useState } from "react"
-import Diamond from "./Diamond"
-import { HORARIO, INSTAGRAM, LOCAL, waLink } from "@/lib/contact"
+import { CNPJ, ENDERECO, INSTAGRAM, MAPS, waLink } from "@/lib/contact"
 
 export default function Footer() {
   const [nome, setNome] = useState("")
 
   const enviar = (e: React.FormEvent) => {
     e.preventDefault()
-    const msg = `Olá! Sou ${nome.trim() || "uma cliente"} e quero agendar minha experiência na Brilhante Conceito.`
+    const msg = `Olá! Sou ${nome.trim() || "um cliente"} e quero criar um projeto exclusivo com a Web Morada Decor.`
     window.open(waLink(msg), "_blank", "noopener,noreferrer")
   }
 
@@ -17,22 +16,22 @@ export default function Footer() {
     <footer className="footer" id="contato">
       <div className="f-cols">
         <div>
-          <h4>Loja</h4>
-          <p>{LOCAL}</p>
-          <p className="dim">{HORARIO}</p>
+          <h4>Loja e fábrica</h4>
+          <p>{ENDERECO}</p>
+          <a href={MAPS} target="_blank" rel="noopener noreferrer">Calcular rota</a>
         </div>
         <div>
           <h4>Atendimento</h4>
-          <a href={waLink("Olá! Vim pelo site da Brilhante Conceito.")} target="_blank" rel="noopener noreferrer">WhatsApp</a>
-          <p className="dim">Joalheria e salão</p>
+          <a href={waLink("Olá! Vim pelo site da Web Morada Decor.")} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <p className="dim">Para todo o Brasil</p>
         </div>
         <div>
           <h4>Siga</h4>
           <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer">Instagram</a>
         </div>
         <form className="f-form" onSubmit={enviar}>
-          <h4>Agende sua experiência</h4>
-          <p className="dim">Diga seu nome e continue a conversa pelo WhatsApp.</p>
+          <h4>Vamos criar algo único juntos</h4>
+          <p className="dim">Diga seu nome e continue a conversa pelo WhatsApp. Rápido, seguro e sem compromisso.</p>
           <div className="f-input">
             <input value={nome} onChange={(e) => setNome(e.target.value)} placeholder="Seu nome" aria-label="Seu nome" autoComplete="name" />
             <button type="submit" className="pill dark"><i>+</i> Enviar</button>
@@ -41,15 +40,12 @@ export default function Footer() {
       </div>
 
       <div className="f-line">
-        <span>© {new Date().getFullYear()} Brilhante Conceito. Todos os direitos reservados.</span>
+        <span>© {new Date().getFullYear()} Web Morada Decor · CNPJ {CNPJ}</span>
         <span style={{ opacity: 0.6 }}>Desenvolvido por <b>MarcosLab</b></span>
         <a href="#inicio" className="bracket">[ Voltar ao topo ]</a>
       </div>
 
-      <div className="f-word" aria-hidden="true">
-        <span>Brilhante</span>
-        <Diamond className="f-gem" size={90} />
-      </div>
+      <div className="f-word" aria-hidden="true"><span>Morada</span></div>
     </footer>
   )
 }

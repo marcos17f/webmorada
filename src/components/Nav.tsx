@@ -4,18 +4,19 @@ import DockNav, { type DockTab } from "./DockNav"
 import { waLink } from "@/lib/contact"
 
 const TABS: DockTab[] = [
-  { label: "Joalheria", panel: { type: "split", items: [
-    { title: "Pulseiras em ouro", desc: "Joalheria", href: "#joalheria", img: "/media/j6.jpg" },
-    { title: "Colares", desc: "Joalheria", href: "#joalheria", img: "/media/j1.jpg" },
-    { title: "Relógios", desc: "Relojoaria", href: "#joalheria", img: "/media/j5.jpg" },
+  { label: "Catálogo", panel: { type: "split", items: [
+    { title: "Jogos de sofá", desc: "Tricô e corda náutica", href: "#catalogo", img: "/media/p/28.webp" },
+    { title: "Chaises", desc: "Para piscina e varanda", href: "#catalogo", img: "/media/p/22.webp" },
+    { title: "Balanços", desc: "Gota e suspenso", href: "#catalogo", img: "/media/p/05.webp" },
   ] } },
-  { label: "Salão", panel: { type: "cards", items: [
-    { title: "Escovas e cuidados", desc: "Assinatura Brilhante", href: "#salao", img: "/media/s1.jpg" },
-    { title: "Beleza completa", desc: "Do começo ao fim", href: "#salao", img: "/media/s2.jpg" },
+  { label: "Acabamentos", panel: { type: "cards", items: [
+    { title: "Tricô Náutico", desc: "Nosso carro-chefe", href: "#acabamentos", img: "/media/ac-trico.webp" },
+    { title: "Corda Náutica", desc: "Resistente e elegante", href: "#acabamentos", img: "/media/ac-corda.webp" },
   ] } },
+  { label: "Fábrica", href: "#fabrica" },
   { label: "Sobre", href: "#sobre" },
 ]
 
 export default function Nav() {
-  return <DockNav brand={{ label: "Brilhante", href: "#inicio" }} tabs={TABS} cta={{ label: "Agendar", href: waLink("Olá! Quero agendar minha experiência na Brilhante Conceito."), external: true }} />
+  return <DockNav brand={{ label: "Web Morada", href: "#inicio" }} tabs={TABS} cta={{ label: "Orçamento", href: waLink("Olá! Quero um orçamento da Web Morada Decor."), external: true }} />
 }

@@ -40,7 +40,7 @@ export default function WhatsAppChat() {
 
   const send = (e: React.FormEvent) => {
     e.preventDefault()
-    const msg = text.trim() || "Olá! Vi o site da Brilhante Conceito e quero agendar minha experiência."
+    const msg = text.trim() || "Olá! Vi o site da Web Morada Decor e quero um orçamento."
     window.open(waLink(msg), "_blank", "noopener,noreferrer")
     setText("")
     setOpen(false)
@@ -52,15 +52,15 @@ export default function WhatsAppChat() {
       {open && (
         <form className="wa-box" onSubmit={send} role="dialog" aria-label="Conversar no WhatsApp">
           <header>
-            <span className="wa-av">B</span>
+            <span className="wa-av">W</span>
             <div>
-              <strong>Brilhante Conceito</strong>
-              <small>Joalheria e Salão</small>
+              <strong>Web Morada Decor</strong>
+              <small>Móveis artesanais</small>
             </div>
             <button type="button" onClick={() => setOpen(false)} aria-label="Fechar">×</button>
           </header>
           <div className="wa-body">
-            <p className="wa-msg">Olá! 👋<br />Quer agendar sua experiência ou conhecer as joias? A conversa continua pelo WhatsApp.</p>
+            <p className="wa-msg">Olá! 👋<br />Quer um orçamento ou um projeto sob medida? A conversa continua pelo WhatsApp.</p>
           </div>
           <div className="wa-in">
             <textarea value={text} onChange={(e) => setText(e.target.value)} rows={1} placeholder="Escreva sua mensagem..." onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) send(e) }} />
